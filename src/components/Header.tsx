@@ -8,6 +8,7 @@ const navItems = [
   { label: "Home", href: "/" },
   { label: "Products", href: "/products" },
   { label: "Batteries", href: "/batteries" },
+  { label: "Tyres", href: "/tyres" },
   { label: "Services", href: "/services" },
   { label: "Parts", href: "/spare-parts" },
   { label: "Blog", href: "/blog" },

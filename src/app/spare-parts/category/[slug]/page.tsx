@@ -119,6 +119,15 @@ export default async function CategoryPartsPage({
               <p className="mb-6 text-base leading-relaxed text-muted">
                 {category.longDescription}
               </p>
+              {category.slug === "tires-wheels" && (
+                <p className="mb-6 text-base leading-relaxed text-muted">
+                  Compare tyre types, sizes and grades in our full{" "}
+                  <Link href="/tyres" className="font-semibold text-primary hover:underline">
+                    industrial and forklift tyres guide
+                  </Link>
+                  .
+                </p>
+              )}
               <div className="mb-6 grid grid-cols-2 gap-3">
                 {["Genuine OEM Parts", "Fast Delivery", "Quality Checked", "Expert Support"].map(
                   (item) => (

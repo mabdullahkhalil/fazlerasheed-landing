@@ -4,6 +4,7 @@ import Image from "next/image";
 const businessLinks = [
   { label: "Products", href: "/products" },
   { label: "Batteries", href: "/batteries" },
+  { label: "Industrial Tyres", href: "/tyres" },
   { label: "Services", href: "/services" },
   { label: "Spare Parts", href: "/spare-parts" },
   { label: "Blog", href: "/blog" },
@@ -21,6 +22,7 @@ const equipmentLinks = [
   { label: "Hand Pallets", href: "/products/hand-pallets" },
   { label: "Lithium Batteries", href: "/products/lithium-batteries" },
   { label: "Lead Acid Batteries", href: "/products/lead-acid-batteries" },
+  { label: "Forklift Tyres", href: "/tyres" },
 ];
 
 const brandLinks = [
