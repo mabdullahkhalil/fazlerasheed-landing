@@ -86,6 +86,7 @@ const corePages = [
   { path: "/", file: "src/app/page.tsx" },
   { path: "/products", file: "src/app/products/page.tsx" },
   { path: "/batteries", file: "src/app/batteries/page.tsx" },
+  { path: "/tyres", file: "src/app/tyres/page.tsx" },
   { path: "/services", file: "src/app/services/page.tsx" },
   { path: "/spare-parts", file: "src/app/spare-parts/page.tsx" },
   { path: "/contact", file: "src/app/contact/page.tsx" },

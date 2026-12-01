@@ -1,6 +1,6 @@
 # Fazlerasheed & Co.
 
-> Fazlerasheed & Co. is a leading importer and dealer of battery operated forklifts, reach trucks, and material handling equipment (MHE) in Pakistan. We deal in the sale and rental of imported equipment, supply lithium and lead-acid traction batteries and spare parts for all major brands, and provide maintenance, battery regeneration, and wheel retreading services. Established with 10+ years of experience and a 200+ machine rental fleet, we are headquartered in Lahore and serve customers across Pakistan.
+> Fazlerasheed & Co. is a leading importer and dealer of battery operated forklifts, reach trucks, and material handling equipment (MHE) in Pakistan. We deal in the sale and rental of imported equipment, supply lithium and lead-acid traction batteries, industrial forklift tyres and spare parts for all major brands, and provide maintenance, battery regeneration, and wheel retreading services. Established with 10+ years of experience and a 200+ machine rental fleet, we are headquartered in Lahore and serve customers across Pakistan.
 
 ## Key Facts
 
@@ -22,6 +22,7 @@
 - [Home](https://fazlerasheed.com/): Company overview, equipment range, and services.
 - [Products](https://fazlerasheed.com/products): Full catalog of forklifts and material handling equipment.
 - [Batteries](https://fazlerasheed.com/batteries): Lithium and lead-acid traction batteries for MHE.
+- [Industrial Tyres](https://fazlerasheed.com/tyres): Solid resilient, press-on band, pneumatic and non-marking tyres for forklifts and MHE, with sizing help and fitting.
 - [Services](https://fazlerasheed.com/services): Rental, maintenance, battery regeneration, wheel retreading, and golf cart maintenance.
 - [Spare Parts](https://fazlerasheed.com/spare-parts): Genuine and aftermarket forklift spare parts for all major brands.
 - [Blog](https://fazlerasheed.com/blog): Guides and articles on forklifts and material handling.

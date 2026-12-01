@@ -321,7 +321,11 @@ Warehouse
                 and rollers used in forklifts, hand pallets, and reach trucks.
                 Our retreading process restores worn wheels to like-new
                 condition, extending their usable life and reducing replacement
-                costs for your fleet.
+                costs for your fleet. Need new tyres instead? See our{" "}
+                <Link href="/tyres" className="font-semibold text-primary hover:underline">
+                  industrial and forklift tyres
+                </Link>
+                .
               </p>
 
               <div className="mb-8 grid grid-cols-2 gap-3">
